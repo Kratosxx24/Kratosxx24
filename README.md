@@ -1,6 +1,6 @@
 ### Hi, I'm Anderson 👋
 
-I build small, fast web apps and games: a campus dining menu, a news feed tuned to me, geography and basketball games. Most of them are plain HTML, CSS and JavaScript with no build step, and they run for free on GitHub Pages, GitHub Actions and Cloudflare Workers.
+I'm a student at Vanderbilt, and I build small, fast web apps and games: a dining menu for campus, a news feed tuned to me, geography and basketball games. Most of them are plain HTML, CSS and JavaScript with no build step, and they run for free on GitHub Pages, GitHub Actions and Cloudflare Workers.
 
 ## Projects
 
